@@ -20,4 +20,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/liuguobin6/crane-xray:latest
+          tags: ghcr.io/liuguobin6468/crane-xray:latest
